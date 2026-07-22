@@ -1,0 +1,399 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+header h1,
+section h2{
+    font-family:'Bebas Neue',sans-serif;
+}
+/* =========================================
+   RESET
+========================================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* Judul */
+header h1,
+section h2,
+aside h2{
+    font-family:'Alfa Slab One', cursive;
+    letter-spacing:2px;
+}
+
+/* Isi Website */
+body{
+    font-family:'Poppins', sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("../ASSET-WRN/KHUSUS-FOTO-WRN/FOTO-WARMIN.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    color:#fff;
+    line-height:1.7;
+}
+
+/* =========================================
+   NAVIGASI
+========================================= */
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    list-style:none;
+    margin:25px 0;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:30px;
+    background:rgba(255,255,255,.10);
+    transition:.3s;
+
+    box-shadow:
+    0 5px 18px rgba(0,0,0,.45);
+}
+
+nav a:hover{
+    background:cyan;
+    color:#000;
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(0,255,255,.45);
+}
+
+/* =========================================
+   GARIS PEMBATAS
+========================================= */
+hr{
+    width:90%;
+    margin:35px auto;
+    border:1px solid rgba(255,255,255,.2);
+}
+
+/* =========================================
+   CARD
+========================================= */
+section,
+aside,
+form{
+
+    width:90%;
+    max-width:1050px;
+
+    margin:40px auto;
+    padding:30px;
+
+    background:rgba(35,35,35,.60);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,.75),
+    0 0 0 2px rgba(255,255,255,.05),
+    0 0 25px rgba(0,255,255,.12);
+}
+
+/* =========================================
+   PARAGRAF
+========================================= */
+p{
+    margin-top:12px;
+}
+
+/* =========================================
+   GAMBAR
+========================================= */
+img{
+    max-width:100%;
+    display:block;
+    margin:20px auto;
+
+    border-radius:15px;
+    border:3px solid rgba(255,255,255,.2);
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.75),
+    0 0 20px rgba(0,255,255,.15);
+}
+
+/* =========================================
+   TABLE
+========================================= */
+table{
+
+    width:100%;
+    margin-top:20px;
+
+    border-collapse:collapse;
+    overflow:hidden;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.65),
+    0 0 15px rgba(0,255,255,.10);
+}
+
+th,
+td{
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:12px;
+
+    text-align:center;
+}
+
+th{
+
+    background:cyan;
+    color:#000;
+}
+
+/* =========================================
+   FORM
+========================================= */
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0 18px;
+
+    border:none;
+    border-radius:10px;
+
+    background:rgba(255,255,255,.92);
+
+    box-shadow:
+    inset 0 2px 5px rgba(0,0,0,.35);
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+button,
+input[type="submit"],
+input[type="reset"]{
+
+    padding:12px 25px;
+
+    border:none;
+    border-radius:30px;
+
+    background:cyan;
+
+    color:#000;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 8px 20px rgba(0,255,255,.45);
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+
+    background:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(255,255,255,.45);
+}
+
+/* =========================================
+   AUDIO VIDEO MAP
+========================================= */
+audio,
+video,
+iframe{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.65);
+}
+
+/* =========================================
+   DETAILS
+========================================= */
+details{
+
+    margin:15px 0;
+    padding:15px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:12px;
+
+    box-shadow:
+    0 6px 18px rgba(0,0,0,.4);
+}
+
+summary{
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* =========================================
+   DIALOG
+========================================= */
+dialog{
+
+    margin:auto;
+
+    padding:20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#2f2f2f;
+
+    color:#fff;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.75);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    background:rgba(0,0,0,.45);
+
+    box-shadow:
+    0 -5px 20px rgba(0,0,0,.5);
+}
+
+/* =========================================
+   FLOATING BUTTON
+========================================= */
+
+.floating-btn{
+
+    position:fixed;
+
+    right:25px;
+    bottom:25px;
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#00e5ff,#00bcd4);
+
+    color:#000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:28px;
+    font-weight:bold;
+
+    box-shadow:
+    0 10px 30px rgba(0,255,255,.45);
+
+    transition:.35s;
+
+    z-index:9999;
+
+}
+
+.floating-btn:hover{
+
+    transform:scale(1.12);
+
+    background:#ffffff;
+
+    box-shadow:
+    0 0 25px cyan,
+    0 0 50px cyan;
+
+}
+
+.floating-btn:active{
+
+    transform:scale(.95);
+
+}
+
+
+.floating-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+
+    width:55px;
+    height:55px;
+
+    background:#007bff;
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+    font-size:24px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    transition:.3s;
+}
+
+.floating-btn:hover{
+    background:#0056b3;
+    transform:scale(1.1);
+}
